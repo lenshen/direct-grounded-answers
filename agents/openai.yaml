@@ -1,0 +1,13 @@
+interface:
+  display_name: 直接且有根據的回答
+  short_description: 讓回答直接、有根據且可執行，避免迎合、廢話、過度免責與重複警告
+  default_prompt: 使用 $direct-grounded-answers 直接分析這個問題，指出最弱假設並給出可執行結論。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
